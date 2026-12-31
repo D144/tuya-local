@@ -1,5 +1,8 @@
 name: Recessed downlight
 products:
+  - id: hfh6psync4tf2ruw
+    manufacturer: Lumary
+    model: 4" Retrofit Recessed Can Lights D1
   - id: nko0qtqcv4dsddvh
     manufacturer: Lumary
     model: D1
@@ -62,3 +65,163 @@ entities:
             range:
               min: 0
               max: 1000
+      # DP 55 selects the ring mode. DP 56 may be absent until a scene changes.
+      - id: 55
+        type: string
+        name: effect
+        optional: true
+        mapping:
+          - dps_val: colour
+            value: "off"
+            available: has_scenes
+          - dps_val: scene
+            value: Scene
+            available: has_scenes
+            constraint: ring_scene
+            conditions:
+              - dps_val: "ARUKUlLgAABkAMFhALQwALVSAMRj"
+                value: "Iceland blue"
+                available: has_scenes
+              - dps_val: "ARYKZGRgAABkAJJfAMZg"
+                value: "Glacier express"
+                available: has_scenes
+              - dps_val: "ARcDXl5gAABkADgvAB5cANVFARpk"
+                value: "Sea of clouds"
+                available: has_scenes
+              - dps_val: "ARgCZGTgAABkALI5AQpkAS1kAT9k"
+                value: "Fireworks at sea"
+                available: has_scenes
+              - dps_val: "ARkKVFRgAABkALEsAMBk"
+                value: "Hut in the snow"
+                available: has_scenes
+              - dps_val: "ARoDS0vgAABkAOA5AQlT"
+                value: "Firefly night"
+                available: has_scenes
+              - dps_val: "ARsDX19gAABkAK45AMRdAPlk"
+                value: "Northland"
+                available: has_scenes
+              - dps_val: "ARwKWlrgAABSAJ1kAI5k"
+                value: "Grassland"
+                available: has_scenes
+              - dps_val: "AR0DUlLgAABkAK5kAKZkAMFkAMxk"
+                value: "Northern lights"
+                available: has_scenes
+              - dps_val: "AR4KUlLgAABkABlkACJeACxbABRkAAxk"
+                value: "Late autumn"
+                available: has_scenes
+              - dps_val: "AUcFTU0AAABkAQNFAMFD"
+                value: "Dream meteor"
+                available: has_scenes
+              - dps_val: "AUgGMjIAAABkAU5BAB9J"
+                value: "Early spring"
+                available: has_scenes
+              - dps_val: "AUkHDg4AAABkANo3AVJBAFw3"
+                value: "Spring outing"
+                available: has_scenes
+              - dps_val: "AUoIMjIAAABkAPdQAClPAQ04AKMn"
+                value: "Night service"
+                available: has_scenes
+              - dps_val: "AUsJMjIAAABkAQNFAEE6ACVLAF5C"
+                value: "Wind chime"
+                available: has_scenes
+              - dps_val: "AUwMMjIAAABkANhNAMFDAQNFAFw3"
+                value: "City lights"
+                available: has_scenes
+              - dps_val: "AU0NMjIAAABkAChkAF5CAMFkAP9Q"
+                value: "Colour marbles"
+                available: has_scenes
+              - dps_val: "AU4OMjIAAABkAD5fAL5c"
+                value: "Summer train"
+                available: has_scenes
+              - dps_val: "AU8PGRkAAABkALxkAC1OAABkAGQ8"
+                value: "Christmas eve"
+                available: has_scenes
+              - dps_val: "AVAQMjIAAABkAOZHAGQ8ARlNALg5"
+                value: "Dream sea"
+                available: has_scenes
+              - dps_val: "AR8CX19gAABkARBkANJkAK1kAItk"
+                value: "Game"
+                available: has_scenes
+              - dps_val: "ASAKVVVgAABkAMJYAT4zAP9GAR1k"
+                value: "Holiday"
+                available: has_scenes
+              - dps_val: "ASEDPDxgAABkAL8YAQQX"
+                value: "Work"
+                available: has_scenes
+              - dps_val: "ASIEZGRgAABkANdcALxTADceACw/AWE/"
+                value: "Party"
+                available: has_scenes
+              - dps_val: "ASMCZGRgAABkAQhLALEvAM1X"
+                value: "Trend"
+                available: has_scenes
+              - dps_val: "ASQKS0tgAABkALwmANZVARhkAPlN"
+                value: "Sports"
+                available: has_scenes
+              - dps_val: "ASUDQ0NgAABkALc1AJtUAM1h"
+                value: "Meditation"
+                available: has_scenes
+              - dps_val: "ASYBWVngAABkARlHAUk9AM1hACZk"
+                value: "Dating"
+                available: has_scenes
+              - dps_val: "ASkCYWHgAABkAAtkANlkACtkAJFkALlk"
+                value: "Christmas"
+                available: has_scenes
+              - dps_val: "ASoBZGRgAABkARVkAQVkAUVkAS9k"
+                value: "Valentine's Day"
+                available: has_scenes
+              - dps_val: "ASsDWlrgAABkAABXARZkANpkALNkAJVk"
+                value: "Halloween"
+                available: has_scenes
+              - dps_val: "ASwKSEhgAABkAD1kAQxbALpJABdh"
+                value: "Thanksgiving Day"
+                available: has_scenes
+              - dps_val: "AS0CWVlgAABkAJxjALxiAHtg"
+                value: "Forest Day"
+                available: has_scenes
+              - dps_val: "AS4DWlpgAABkAT42AQxWAR8j"
+                value: "Mothers Day"
+                available: has_scenes
+              - dps_val: "AS8CZGTgAABkANxCALZKAOFN"
+                value: "Fathers Day"
+                available: has_scenes
+              - dps_val: "ATACXl5gAABkAABkAHhkALtk"
+                value: "Football Day"
+                available: has_scenes
+              - dps_val: "ATMDUlJgAABkAIhQANI5APsn"
+                value: "Summer idyll"
+                available: has_scenes
+              - dps_val: "ATQDXV1gAABkAPc2ATUrAMY0AJEp"
+                value: "Dream of the sea"
+                available: has_scenes
+              - dps_val: "ATUDUlJgAABNARJiATBd"
+                value: "Love and dream"
+                available: has_scenes
+              - dps_val: "ATYCSUlgAABkAGY8ADxJAB5k"
+                value: "Spring fishing"
+                available: has_scenes
+              - dps_val: "ATcKWlpgAABkADNYABhkAQBFAONeAKww"
+                value: "Neon world"
+                available: has_scenes
+              - dps_val: "ATgCV1fgAABkAQxkARpBAUdZABVkADw4"
+                value: "Dreamland"
+                available: has_scenes
+              - dps_val: "ATkDSEjgAABkAFlkALNH"
+                value: "Summer wind"
+                available: has_scenes
+              - dps_val: "AToCXV3gAABNALReARxkAOhJAMZf"
+                value: "Planet journey"
+                available: has_scenes
+      - id: 56
+        type: string
+        name: ring_scene
+        hidden: true
+        optional: true
+      - id: 55
+        type: string
+        name: has_scenes
+        hidden: true
+        optional: true
+        mapping:
+          - dps_val: null
+            value: false
+          - value: true
